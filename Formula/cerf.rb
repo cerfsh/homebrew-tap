@@ -1,24 +1,24 @@
 class Cerf < Formula
   desc "A shell."
   homepage "https://github.com/cerfsh/cerf"
-  version "0.4.0"
+  version "0.5.0"
   license "Apache-2.0"
 
   if OS.mac?
     if Hardware::CPU.intel?
-      url "https://github.com/cerfsh/cerf/releases/download/v0.4.0/cerf-0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "93e9f2d2a9e329f95d6298510a9f4847cb4a39515e9f5b36d05ca481a4b213a2"
+      url "https://github.com/cerfsh/cerf/releases/download/v0.5.0/cerf-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "591e17f13429768178e477e226618d7545eee38ffd0ba402ccedd555b77f82b4"
     elsif Hardware::CPU.arm?
-      url "https://github.com/cerfsh/cerf/releases/download/v0.4.0/cerf-0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "dcb169404573628d6e71fa4a5c63c141c65a6201cd66b92b63ad3d3c985fecf7"
+      url "https://github.com/cerfsh/cerf/releases/download/v0.5.0/cerf-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "cff8fd37ed455459551e4a52b898ee607cf0e8ae4824dbb91c80fd8477f6d914"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/cerfsh/cerf/releases/download/v0.4.0/cerf-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "094dd5d83ed7128d843c1aa8531a13684d91c2b5441cf1deae4a960220b9def9"
+      url "https://github.com/cerfsh/cerf/releases/download/v0.5.0/cerf-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e602e204520d1c1f0abe2722733b7ddb0356f020d284e632c249f0533adf0cf6"
     elsif Hardware::CPU.arm?
-      url "https://github.com/cerfsh/cerf/releases/download/v0.4.0/cerf-0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bfac4c4f7fbd6da7557c09774d148ee22b13dfbca10a2b9da30d039e96f95ed5"
+      url "https://github.com/cerfsh/cerf/releases/download/v0.5.0/cerf-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "94cb011867090322a50046f9a92635fbc0cc86717b43a3ef7129117aa2880bb6"
     end
   end
 
